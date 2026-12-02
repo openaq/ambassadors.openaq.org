@@ -30,12 +30,6 @@ jobs:
     - name: Install dependencies
       run: pnpm install --frozen-lockfile
 
-    - name: Debug sharp
-      run: |
-        node -v && pnpm -v
-        ls node_modules/.pnpm | grep -iE '^(sharp|@img)' || echo "no sharp packages"
-        cd node_modules/astro && node -e "import('sharp').then(m=>console.log('sharp ok', m.default.versions), e=>{console.error(e); process.exit(1)})"
-
     - name: Build site
       run: pnpm run build
       env:
