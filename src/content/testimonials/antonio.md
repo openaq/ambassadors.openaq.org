@@ -1,5 +1,5 @@
 ---
-name: "Antonio Banze"
+ambassador: "antonio-hermano-banze"
 image: "@assets/images/antonio.png"
 ---
 

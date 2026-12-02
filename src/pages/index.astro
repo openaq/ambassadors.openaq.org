@@ -39,6 +39,8 @@ const orderedEngageCards = engageCards.sort(
     desiredOrderEngage.indexOf(a.data.title) -
     desiredOrderEngage.indexOf(b.data.title)
 );
+
+console.log((await getCollection("ambassadors")).map((a) => a.id));
 ---
 
 <style lang="scss">

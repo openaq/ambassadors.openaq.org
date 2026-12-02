@@ -81,15 +81,22 @@ collections:
 
   - name: "testimonials"
     label: "Testimonials"
-    identifier_field: name
+    identifier_field: ambassador
     folder: "src/content/testimonials"
     format: "yaml-frontmatter"
     create: true
-    slug: "{{slug}}"
+    slug: "{{ambassador}}"
+    summary: "{{ambassador}}"
     editor:
       preview: true
     fields:
-      - { label: "Name", name: "name", widget: "string" }
+      - label: "Ambassador"
+        name: "ambassador"
+        widget: "relation"
+        collection: "ambassadors"
+        search_fields: ["name"]
+        display_fields: ["name"]
+        value_field: "{{slug}}"
       - { label: "Image", name: "image", widget: "image" }
       - { label: "Body", name: "body", widget: "markdown" }
 

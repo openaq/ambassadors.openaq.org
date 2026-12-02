@@ -1,12 +1,14 @@
 ---
 import { Image } from "astro:assets";
-import type { CollectionEntry } from "astro:content";
+import{ getEntry, type CollectionEntry } from "astro:content";
 
 interface Props {
   testimonial: CollectionEntry<"testimonials">;
 }
 
 const { testimonial } = Astro.props;
+const ambassador = await getEntry(testimonial.data.ambassador);
+
 ---
 
 <style lang="scss">
@@ -77,12 +79,12 @@ const { testimonial } = Astro.props;
   <div class="testimonial-card__img">
     <Image
       src={testimonial.data.image}
-      alt={testimonial.data.name}
+      alt={ambassador.data.name}
       width={300}
     />
   </div>
   <div class="testimonial-content">
     <q class="quote">{testimonial.body}</q>
-    <p>— {testimonial.data.name} '24 Cohort</p>
+    <p>— {ambassador.data.name} {`'${String(ambassador.data.year).slice(-2)}`} Cohort</p>
   </div>
 </article>

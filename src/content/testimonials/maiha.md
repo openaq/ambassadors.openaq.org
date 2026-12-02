@@ -1,5 +1,5 @@
 ---
-name: Maiha Hameed
+ambassador: 'aminath_hameed'
 image: "@assets/images/maiha.png"
 ---
 

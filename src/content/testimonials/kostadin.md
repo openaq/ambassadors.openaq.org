@@ -1,5 +1,5 @@
 ---
-name: "Kostadin Kostadinov"
+ambassador: "kostadin-kostadinov"
 image: "@assets/images/kostadin.png"
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: "Rafaela Chiminelli Borth"
+ambassador: "rafaela-chiminelli-borth"
 image: "@assets/images/rafa.png"
 ---
 
